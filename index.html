@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Aid & Medical Emergencies (A2) — Vocabulary & Phrases</title>
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #526071;
+    --accent: #3a7d6b;
+    --accent-light: #e7f2ef;
+    --accent-border: #c5ded7;
+    --secondary: #8b5e83;
+    --secondary-light: #f6eff5;
+    --border: #e2e8f0;
+    --radius: 14px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    padding: 24px 16px 64px;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  header {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.82rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+
+  /* Toolbar */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 20px;
+    margin-bottom: 24px;
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  }
+
+  .search-box {
+    flex: 1 1 240px;
+    position: relative;
+  }
+
+  .search-box input {
+    width: 100%;
+    padding: 9px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .search-box input:focus {
+    border-color: var(--accent);
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .btn {
+    background: #f1f5f9;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .btn:hover {
+    background: #e2e8f0;
+  }
+
+  .btn.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .tab-btn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .tab-btn:hover {
+    border-color: var(--accent-border);
+    color: var(--text);
+  }
+
+  .tab-btn.active {
+    background: var(--accent-light);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  /* Sections */
+  .section-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .count-pill {
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: #f1f5f9;
+    color: var(--muted);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  .sub-heading {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 20px 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sub-heading:first-of-type {
+    margin-top: 6px;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+  }
+
+  th {
+    text-align: left;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    padding: 10px 12px;
+    background: #f8fafc;
+    border-bottom: 1px solid var(--border);
+  }
+
+  td {
+    padding: 12px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: top;
+    font-size: 0.96rem;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  tr:hover td {
+    background-color: #fafcfb;
+  }
+
+  .en-term {
+    font-weight: 600;
+    color: #0f172a;
+    width: 34%;
+  }
+
+  .pos-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--muted);
+    background: #f1f5f9;
+    padding: 1px 7px;
+    border-radius: 6px;
+    margin-left: 6px;
+  }
+
+  .uk-trans {
+    color: #1e293b;
+    width: 32%;
+    transition: filter 0.2s, opacity 0.2s;
+  }
+
+  .ex-sentence {
+    color: var(--muted);
+    font-size: 0.9rem;
+    width: 34%;
+  }
+
+  /* Study Mode Blur */
+  body.hide-uk .uk-trans {
+    filter: blur(5px);
+    user-select: none;
+    cursor: pointer;
+  }
+
+  body.hide-uk .uk-trans:hover,
+  body.hide-uk .uk-trans.revealed {
+    filter: none;
+  }
+
+  body.hide-en .en-term .word-text {
+    filter: blur(5px);
+    user-select: none;
+    cursor: pointer;
+  }
+
+  body.hide-en .en-term .word-text:hover,
+  body.hide-en .en-term.revealed .word-text {
+    filter: none;
+  }
+
+  .hidden {
+    display: none !important;
+  }
+
+  @media (max-width: 720px) {
+    header, .section-card {
+      padding: 18px 16px;
+    }
+    th {
+      display: none;
+    }
+    table, tbody, tr, td {
+      display: block;
+      width: 100%;
+    }
+    tr {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 3px 0;
+      border: none;
+      width: 100% !important;
+    }
+    .uk-trans {
+      font-weight: 500;
+      color: var(--accent);
+    }
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+    }
+    .toolbar, .tabs {
+      display: none !important;
+    }
+    .section-card {
+      box-shadow: none;
+      border: 1px solid #ccc;
+      break-inside: avoid;
+    }
+    body.hide-uk .uk-trans,
+    body.hide-en .en-term .word-text {
+      filter: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="badge">Level A2 • Complete Study Sheet</div>
+    <h1>First Aid &amp; Medical Emergencies: Vocabulary &amp; Phrases</h1>
+    <p class="subtitle">Увесь словниковий запас, сталі вирази та фрази для надання першої допомоги з точним українським перекладом і прикладами.</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Пошук слова або фрази (EN / UA)...">
+    </div>
+    <div class="controls">
+      <button class="btn" id="toggleUkBtn" onclick="toggleBlur('uk')">Приховати переклад</button>
+      <button class="btn" id="toggleEnBtn" onclick="toggleBlur('en')">Приховати англійську</button>
+      <button class="btn" onclick="window.print()">Друк / PDF</button>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="filterTab('all', this)">Усе разом</button>
+    <button class="tab-btn" onclick="filterTab('vocab1', this)">1. Вокабуляр: First Aid</button>
+    <button class="tab-btn" onclick="filterTab('vocab2', this)">2. Вокабуляр: Medical Emergencies</button>
+    <button class="tab-btn" onclick="filterTab('phrases-context', this)">3. Фрази з уроків</button>
+    <button class="tab-btn" onclick="filterTab('phrases-actions', this)">4. Дії: Що робити в екстрених ситуаціях</button>
+  </div>
+
+  <!-- SECTION 1: FIRST AID VOCABULARY -->
+  <section class="section-card" data-category="vocab1">
+    <div class="section-header">
+      <h2 class="section-title">1. Core Vocabulary: First Aid (Перша допомога)</h2>
+      <span class="count-pill">16 слів та виразів</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>English</th>
+          <th>Український переклад</th>
+          <th>Example (A2)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">first aid kit</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">аптечка першої допомоги</td>
+          <td class="ex-sentence">Every car and home should have a first aid kit.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">ambulance</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">швидка допомога (автомобіль)</td>
+          <td class="ex-sentence">Someone called an ambulance after the car accident.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">conscious</span> <span class="pos-tag">adj</span></td>
+          <td class="uk-trans">при тямі, у свідомості</td>
+          <td class="ex-sentence">She fell down, but she is conscious and can talk.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">unconscious</span> <span class="pos-tag">adj</span></td>
+          <td class="uk-trans">непритомний, без свідомості</td>
+          <td class="ex-sentence">He hit his head and was unconscious for two minutes.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">responsive</span> <span class="pos-tag">adj</span></td>
+          <td class="uk-trans">який реагує (на голос або дотик)</td>
+          <td class="ex-sentence">The injured man is responsive — he opened his eyes when I spoke.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">unresponsive</span> <span class="pos-tag">adj</span></td>
+          <td class="uk-trans">який не реагує (не відповідає на звертання чи дотик)</td>
+          <td class="ex-sentence">If a person is unresponsive, check their breathing immediately.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">breathing</span> <span class="pos-tag">noun / adj</span></td>
+          <td class="uk-trans">дихання / дихаючий (той, що дихає)</td>
+          <td class="ex-sentence">Look at their chest to check if they are breathing.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">chest compressions</span> <span class="pos-tag">noun (pl)</span></td>
+          <td class="uk-trans">натискання на грудну клітку (непрямий масаж серця)</td>
+          <td class="ex-sentence">If the person is not breathing, start chest compressions.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">recovery position</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">стабільне бічне положення (відновлювальне положення)</td>
+          <td class="ex-sentence">Put an unconscious but breathing person into the recovery position.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">sterile gauze</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">стерильна марля / стерильна серветка</td>
+          <td class="ex-sentence">Cover the open cut with sterile gauze to keep it clean.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">bandage</span> <span class="pos-tag">noun / verb</span></td>
+          <td class="uk-trans">бинт, пов'язка / перев'язувати</td>
+          <td class="ex-sentence">Wrap a clean bandage around the injured wrist.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to apply pressure</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">притиснути, натиснути (на рану, щоб зупинити кров)</td>
+          <td class="ex-sentence">Apply firm pressure to the wound with a clean cloth.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">ice pack</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">пакет із льодом, холодний компрес</td>
+          <td class="ex-sentence">Put an ice pack on your ankle to reduce the swelling.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">antiseptic</span> <span class="pos-tag">noun / adj</span></td>
+          <td class="uk-trans">антисептик / антисептичний</td>
+          <td class="ex-sentence">Clean the small scratch with antiseptic before putting on a plaster.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">wound</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">рана</td>
+          <td class="ex-sentence">Wash your hands before touching a wound.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">bleeding</span> <span class="pos-tag">noun / adj</span></td>
+          <td class="uk-trans">кровотеча / який кровоточить</td>
+          <td class="ex-sentence">Heavy bleeding can be very dangerous.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2: MEDICAL EMERGENCIES VOCABULARY -->
+  <section class="section-card" data-category="vocab2">
+    <div class="section-header">
+      <h2 class="section-title">2. Core Vocabulary: Medical Emergencies (Невідкладні стани та травми)</h2>
+      <span class="count-pill">12 слів та виразів</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>English</th>
+          <th>Український переклад</th>
+          <th>Example (A2)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">to faint</span> <span class="pos-tag">verb</span></td>
+          <td class="uk-trans">знепритомніти, втратити свідомість</td>
+          <td class="ex-sentence">It was so hot on the bus that a woman nearly fainted.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to have a nosebleed</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">мати носову кровотечу (коли тече кров із носа)</td>
+          <td class="ex-sentence">When you have a nosebleed, sit down and lean forward.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to have a blister</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">натерти мозоль (водяний пухир)</td>
+          <td class="ex-sentence">I walked in new shoes all day, and now I have a blister on my heel.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to have a sprain</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">мати розтягнення зв'язок</td>
+          <td class="ex-sentence">He twisted his ankle while running and now he has a sprain.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to have a bruise</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">мати синяк (гематому)</td>
+          <td class="ex-sentence">She hit her arm on the table and has a big purple bruise.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to have a seizure</span> <span class="pos-tag">verb phrase</span></td>
+          <td class="uk-trans">мати судомний напад (напад судом)</td>
+          <td class="ex-sentence">If someone has a seizure, move sharp objects away from them.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to slip</span> <span class="pos-tag">verb</span></td>
+          <td class="uk-trans">посковзнутися</td>
+          <td class="ex-sentence">Be careful! The floor is wet and you might slip.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to trip</span> <span class="pos-tag">verb</span></td>
+          <td class="uk-trans">спіткнутися (перечепитися через щось)</td>
+          <td class="ex-sentence">He didn't see the bag on the floor and tripped over it.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to choke</span> <span class="pos-tag">verb</span></td>
+          <td class="uk-trans">вдавитися, задихатися (коли їжа чи предмет перекрили дихальні шляхи)</td>
+          <td class="ex-sentence">Eat slowly so you don't choke on your food.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">deep wound</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">глибока рана</td>
+          <td class="ex-sentence">A deep wound needs medical help and maybe stitches.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">concussion</span> <span class="pos-tag">noun</span></td>
+          <td class="uk-trans">струс мозку</td>
+          <td class="ex-sentence">After falling off his bike without a helmet, he had a concussion.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">burn</span> <span class="pos-tag">noun / verb</span></td>
+          <td class="uk-trans">опік / обпектися</td>
+          <td class="ex-sentence">Cool a minor burn under cold running water for 10 minutes.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 3: LESSON PHRASES & COLLOCATIONS -->
+  <section class="section-card" data-category="phrases-context">
+    <div class="section-header">
+      <h2 class="section-title">3. Useful Phrases &amp; Expressions from the Lessons (Корисні фрази з уроків)</h2>
+      <span class="count-pill">22 фрази</span>
+    </div>
+
+    <div class="sub-heading">A. Describing Symptoms &amp; Situations (Опис симптомів та ситуацій)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>English Phrase</th>
+          <th>Український переклад</th>
+          <th>Context / Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">medical emergency</span></td>
+          <td class="uk-trans">невідкладний медичний стан / екстрений випадок</td>
+          <td class="ex-sentence">Call 112 or 911 immediately in a medical emergency.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to give / provide first aid</span></td>
+          <td class="uk-trans">надавати першу допомогу</td>
+          <td class="ex-sentence">Have you ever given first aid to someone?</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">emergency services</span></td>
+          <td class="uk-trans">екстрені служби (швидка, поліція, пожежники)</td>
+          <td class="ex-sentence">What is the phone number for emergency services in your country?</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">heavy / severe bleeding</span></td>
+          <td class="uk-trans">сильна кровотеча</td>
+          <td class="ex-sentence">Press hard on the wound to stop heavy bleeding.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to feel dizzy / weak</span></td>
+          <td class="uk-trans">відчувати запаморочення / слабкість</td>
+          <td class="ex-sentence">Sit down if you suddenly feel dizzy or weak.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to hit one's head</span></td>
+          <td class="uk-trans">вдаритися головою</td>
+          <td class="ex-sentence">He slipped on the ice and hit his head.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to twist one's ankle</span></td>
+          <td class="uk-trans">підвернути щиколотку</td>
+          <td class="ex-sentence">She tripped on the stairs and twisted her ankle.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to be in shock</span></td>
+          <td class="uk-trans">бути в стані шоку</td>
+          <td class="ex-sentence">After the crash, the driver was pale and in shock.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">swelling and pain</span></td>
+          <td class="uk-trans">набряк і біль</td>
+          <td class="ex-sentence">Cold helps to reduce swelling and pain.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">airway is blocked</span></td>
+          <td class="uk-trans">дихальні шляхи перекриті</td>
+          <td class="ex-sentence">When a person chokes, their airway is blocked.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">to lose consciousness</span></td>
+          <td class="uk-trans">втратити свідомість</td>
+          <td class="ex-sentence">Call an ambulance if the injured person loses consciousness.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">B. Calling 911 / 112 &amp; Talking to an Operator (Дзвінок у службу порятунку)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>English Phrase</th>
+          <th>Український переклад</th>
+          <th>Context / Note</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">Stay calm!</span></td>
+          <td class="uk-trans">Зберігайте спокій! / Не панікуйте!</td>
+          <td class="ex-sentence">First, take a deep breath and stay calm.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">What's your emergency?</span></td>
+          <td class="uk-trans">Що у вас трапилося? (стандартне питання оператора)</td>
+          <td class="ex-sentence">Operator: "911, what's your emergency?"</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">There has been an accident.</span></td>
+          <td class="uk-trans">Трапився нещасний випадок / аварія.</td>
+          <td class="ex-sentence">There has been an accident on Main Street.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">We need an ambulance right away.</span></td>
+          <td class="uk-trans">Нам негайно потрібна швидка допомога.</td>
+          <td class="ex-sentence">Please send an ambulance right away!</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">What is your exact location?</span></td>
+          <td class="uk-trans">Яке ваше точне місцезнаходження (адреса)?</td>
+          <td class="ex-sentence">Tell the operator your exact location first.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Is the person conscious and breathing?</span></td>
+          <td class="uk-trans">Людина при тямі та дихає?</td>
+          <td class="ex-sentence">The operator always asks if the person is conscious and breathing.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Help is on the way.</span></td>
+          <td class="uk-trans">Допомога вже в дорозі.</td>
+          <td class="ex-sentence">Stay on the line — help is on the way.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Don't hang up!</span></td>
+          <td class="uk-trans">Не кладіть слухавку!</td>
+          <td class="ex-sentence">Don't hang up until the operator tells you to.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Are you okay? Can you hear me?</span></td>
+          <td class="uk-trans">З вами все гаразд? Ви мене чуєте?</td>
+          <td class="ex-sentence">Tap their shoulder gently and ask: "Can you hear me?"</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Do you need help?</span></td>
+          <td class="uk-trans">Вам потрібна допомога?</td>
+          <td class="ex-sentence">Always ask a conscious person before touching them.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Help will be here soon.</span></td>
+          <td class="uk-trans">Допомога скоро прибуде.</td>
+          <td class="ex-sentence">Reassure the injured person: "Help will be here soon."</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 4: WHAT TO DO IN EMERGENCIES (ACTION PHRASES) -->
+  <section class="section-card" data-category="phrases-actions">
+    <div class="section-header">
+      <h2 class="section-title">4. First Aid Actions: What Should We Do? (Що робити в різних ситуаціях)</h2>
+      <span class="count-pill">26 фраз-інструкцій</span>
+    </div>
+
+    <div class="sub-heading">General Safety &amp; Unconscious Person (Загальна безпека та людина без свідомості)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Action Phrase (English)</th>
+          <th>Український переклад</th>
+          <th>When to use (Коли застосовувати)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">Check if the area is safe.</span></td>
+          <td class="uk-trans">Перевірте, чи безпечне місце навколо.</td>
+          <td class="ex-sentence">Before helping anyone (e.g. near traffic or fire).</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Call an ambulance immediately.</span></td>
+          <td class="uk-trans">Негайно викличте швидку допомогу.</td>
+          <td class="ex-sentence">In any serious or life-threatening emergency.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Check if they are responsive.</span></td>
+          <td class="uk-trans">Перевірте, чи людина реагує (поплескайте по плечу і покличте).</td>
+          <td class="ex-sentence">When someone is lying on the ground.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Check if they are breathing.</span></td>
+          <td class="uk-trans">Перевірте, чи людина дихає (протягом 10 секунд).</td>
+          <td class="ex-sentence">When a person is unconscious / unresponsive.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Put them in the recovery position.</span></td>
+          <td class="uk-trans">Покладіть людину в стабільне бічне положення.</td>
+          <td class="ex-sentence">When the person is unconscious, BUT breathing normally.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Start chest compressions right away.</span></td>
+          <td class="uk-trans">Негайно почніть натискання на грудну клітку.</td>
+          <td class="ex-sentence">When the person is unconscious AND not breathing.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Don't move the person unless there is danger.</span></td>
+          <td class="uk-trans">Не рухайте постраждалого, якщо немає прямої небезпеки.</td>
+          <td class="ex-sentence">After a fall, car crash, or suspected neck/back injury.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">Bleeding &amp; Wounds (Кровотечі та рани)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Action Phrase (English)</th>
+          <th>Український переклад</th>
+          <th>When to use (Коли застосовувати)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">Apply firm pressure to the wound with a clean cloth or sterile gauze.</span></td>
+          <td class="uk-trans">Міцно притисніть рану чистою тканиною або стерильною серветкою.</td>
+          <td class="ex-sentence">For heavy bleeding or a deep wound (e.g. on an arm, leg, or stomach).</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Wrap a bandage firmly around the wound.</span></td>
+          <td class="uk-trans">Щільно забинтуйте рану бинтом.</td>
+          <td class="ex-sentence">To hold the sterile gauze in place and control bleeding.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">If blood soaks through, add another cloth on top.</span></td>
+          <td class="uk-trans">Якщо кров просочується, покладіть зверху ще одну тканину (не знімаючи першу).</td>
+          <td class="ex-sentence">For severe bleeding from a deep wound.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Clean the small cut with antiseptic.</span></td>
+          <td class="uk-trans">Обробити невеликий поріз антисептиком.</td>
+          <td class="ex-sentence">For minor cuts, scrapes, or scratches.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Do NOT pull out an object stuck in a deep wound.</span></td>
+          <td class="uk-trans">НЕ витягуйте предмет, що застряг у глибокій рані.</td>
+          <td class="ex-sentence">If glass, metal, or wood is inside the wound.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">Nosebleed &amp; Fainting (Носова кровотеча та непритомність)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Action Phrase (English)</th>
+          <th>Український переклад</th>
+          <th>When to use (Коли застосовувати)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">Sit down and lean slightly forward.</span></td>
+          <td class="uk-trans">Сядьте і злегка нахиліться вперед.</td>
+          <td class="ex-sentence">When you have a nosebleed (so blood doesn't go down your throat).</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Pinch the soft part of your nose for 10–15 minutes.</span></td>
+          <td class="uk-trans">Затисніть м'яку частину носа на 10–15 хвилин.</td>
+          <td class="ex-sentence">To stop a nosebleed.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Do NOT lean your head back.</span></td>
+          <td class="uk-trans">НЕ закидайте голову назад.</td>
+          <td class="ex-sentence">Important rule during a nosebleed.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Lay the person down on their back and raise their legs.</span></td>
+          <td class="uk-trans">Покладіть людину на спину і трохи підніміть їй ноги.</td>
+          <td class="ex-sentence">When someone faints or feels dizzy.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Loosen tight clothing and open a window for fresh air.</span></td>
+          <td class="uk-trans">Послабте тісний одяг і відчиніть вікно для свіжого повітря.</td>
+          <td class="ex-sentence">When someone faints in a hot or crowded place.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">Concussion, Sprain, Choking &amp; Seizure (Струс мозку, розтягнення, вдавлення та судоми)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Action Phrase (English)</th>
+          <th>Український переклад</th>
+          <th>When to use (Коли застосовувати)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="en-term"><span class="word-text">Keep the person still and quiet, and watch their symptoms.</span></td>
+          <td class="uk-trans">Забезпечте людині спокій і нерухомість та спостерігайте за симптомами.</td>
+          <td class="ex-sentence">When someone hits their head and might have a concussion.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Apply a wrapped ice pack to the injured area.</span></td>
+          <td class="uk-trans">Прикладіть загорнутий пакет із льодом до травмованого місця.</td>
+          <td class="ex-sentence">For a sprain, bruise, or minor bump.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Rest the injured ankle and keep it raised.</span></td>
+          <td class="uk-trans">Дайте травмованій щиколотці спокій і тримайте її піднятою.</td>
+          <td class="ex-sentence">When someone has a sprain.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Encourage them to cough if they can.</span></td>
+          <td class="uk-trans">Заохочуйте людину кашляти, якщо вона може.</td>
+          <td class="ex-sentence">Mild choking (when the person can still breathe or speak).</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Give 5 sharp back blows between the shoulder blades.</span></td>
+          <td class="uk-trans">Зробіть 5 різких ударів долонею по спині між лопатками.</td>
+          <td class="ex-sentence">Severe choking (when the person cannot breathe or speak).</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Give 5 abdominal thrusts (Heimlich maneuver).</span></td>
+          <td class="uk-trans">Зробіть 5 поштовхів у живіт (прийом Геймліха).</td>
+          <td class="ex-sentence">If back blows don't clear the airway during choking.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Move sharp or hard objects away and cushion their head.</span></td>
+          <td class="uk-trans">Приберіть гострі чи тверді предмети та підкладіть щось м'яке під голову.</td>
+          <td class="ex-sentence">When someone is having a seizure.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Do NOT hold the person down or put anything in their mouth.</span></td>
+          <td class="uk-trans">НЕ утримуйте людину силою і нічого не кладіть їй до рота.</td>
+          <td class="ex-sentence">Important safety rule during a seizure.</td>
+        </tr>
+        <tr>
+          <td class="en-term"><span class="word-text">Cool the burn under cool running water for 10–20 minutes.</span></td>
+          <td class="uk-trans">Охолоджуйте опік під прохолодною проточною водою 10–20 хвилин.</td>
+          <td class="ex-sentence">For a thermal burn (do NOT use ice or butter).</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+<script>
+  // Search functionality
+  const searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function () {
+    const query = this.value.toLowerCase().trim();
+    const rows = document.querySelectorAll('tbody tr');
+    rows.forEach(row => {
+      const text = row.innerText.toLowerCase();
+      row.style.display = text.includes(query) ? '' : 'none';
+    });
+  });
+
+  // Tab filter
+  function filterTab(category, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const sections = document.querySelectorAll('.section-card');
+    sections.forEach(sec => {
+      if (category === 'all' || sec.dataset.category === category) {
+        sec.classList.remove('hidden');
+      } else {
+        sec.classList.add('hidden');
+      }
+    });
+  }
+
+  // Blur toggle for self-study
+  function toggleBlur(lang) {
+    if (lang === 'uk') {
+      document.body.classList.toggle('hide-uk');
+      document.getElementById('toggleUkBtn').classList.toggle('active');
+      document.querySelectorAll('.uk-trans').forEach(el => el.classList.remove('revealed'));
+    } else {
+      document.body.classList.toggle('hide-en');
+      document.getElementById('toggleEnBtn').classList.toggle('active');
+      document.querySelectorAll('.en-term').forEach(el => el.classList.remove('revealed'));
+    }
+  }
+
+  // Click individual blurred cell to reveal
+  document.addEventListener('click', function (e) {
+    const ukCell = e.target.closest('.uk-trans');
+    if (ukCell && document.body.classList.contains('hide-uk')) {
+      ukCell.classList.toggle('revealed');
+    }
+    const enCell = e.target.closest('.en-term');
+    if (enCell && document.body.classList.contains('hide-en')) {
+      enCell.classList.toggle('revealed');
+    }
+  });
+</script>
+
+</body>
+</html>
